@@ -1,7 +1,6 @@
 class Arvin < Formula
   desc "Staged kill switch and safety ladder for autonomous agent runs"
   homepage "https://david-engelmann.github.io/arvin/"
-  version "0.4.1"
   license "MIT"
 
   on_macos do

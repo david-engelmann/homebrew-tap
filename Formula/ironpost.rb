@@ -1,7 +1,6 @@
 class Ironpost < Formula
   desc "Local tool-call firewall for shell, file, and network calls"
   homepage "https://david-engelmann.github.io/ironpost/"
-  version "0.4.1"
   license "MIT"
 
   on_macos do

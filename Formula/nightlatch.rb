@@ -1,7 +1,6 @@
 class Nightlatch < Formula
   desc "Encrypted capability secrets broker for autonomous agents"
   homepage "https://david-engelmann.github.io/nightlatch/"
-  version "0.4.1"
   license "MIT"
 
   on_macos do
