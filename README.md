@@ -1,10 +1,12 @@
 # homebrew-tap
 
-Homebrew formulas for David Engelmann's Autocode Systems tools (`ironpost`, `nightlatch`, `arvin`, `mayflybox`).
+Homebrew formulas for David Engelmann's Autocode Systems tools (`ironpost`, `nightlatch`, `arvin`, `mayflybox`, `stillgate`, `canaryfield`).
 
 ```sh
 brew install david-engelmann/tap/ironpost
 brew install david-engelmann/tap/nightlatch
 brew install david-engelmann/tap/arvin
 brew install david-engelmann/tap/mayflybox
+brew install david-engelmann/tap/stillgate
+brew install david-engelmann/tap/canaryfield
 ```
