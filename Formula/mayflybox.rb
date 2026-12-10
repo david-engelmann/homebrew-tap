@@ -1,19 +1,19 @@
 class Mayflybox < Formula
   desc "Disposable Linux namespace sandbox for single-command agent tasks"
   homepage "https://david-engelmann.github.io/mayflybox/"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   depends_on :linux
 
   on_arm do
-    url "https://github.com/david-engelmann/mayflybox/releases/download/v0.4.0/mayflybox-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "cc0b45cdde74b5ebc3897c88c3c4a3fcb0cc4ce7fa8cd70e49150bfa40fad187"
+    url "https://github.com/david-engelmann/mayflybox/releases/download/v0.4.1/mayflybox-v0.4.1-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "314fb4092b34ed20ca91cd454b14fa8f8c1c4a3e9e547842c57d0ec867c5ac81"
   end
 
   on_intel do
-    url "https://github.com/david-engelmann/mayflybox/releases/download/v0.4.0/mayflybox-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "a2efca3e760af1d90904b5a9986c81d33f02a11201cd86d39593a15fadb348f1"
+    url "https://github.com/david-engelmann/mayflybox/releases/download/v0.4.1/mayflybox-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "27a7bba1dd67873900d7594f7c601240792af5d23e51dcddbf77e0379cae5580"
   end
 
   def install

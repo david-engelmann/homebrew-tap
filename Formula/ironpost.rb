@@ -1,28 +1,28 @@
 class Ironpost < Formula
   desc "Local tool-call firewall for shell, file, and network calls"
   homepage "https://david-engelmann.github.io/ironpost/"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.0/ironpost-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "328d5b743fce9ed4bac967debf9b9564b8600670af90613143192e9a2261b162"
+      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.1/ironpost-v0.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "12b991682cc0ed0f5290158c03015a78115cd86aaa3d2b25da2e0d2997410992"
     end
     on_intel do
-      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.0/ironpost-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f3a427dd7255d6800d86d6833fe29294a407107b1b79366bd512b0b58c2b23e7"
+      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.1/ironpost-v0.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "22edd81b5daaf3854877990634295a1847f91855492ef06454f7bca054a2af8e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.0/ironpost-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ccdeedea852e52d2708445f31a52883f778d0972ea74325a7179f42b2cb67fd2"
+      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.1/ironpost-v0.4.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "266ed925613494c82fa92facca3bc10780b9f9ebf2d1935113d63a996df88d4d"
     end
     on_intel do
-      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.0/ironpost-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4fdb2bd5fcac5c4c39d77ee4653d8e3a7efba5658bce7b924ab6f30e28b79f56"
+      url "https://github.com/david-engelmann/ironpost/releases/download/v0.4.1/ironpost-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fa0eff0cd210533f3a283eb901e3214fb8d8e7657900d9c9c9d11f8df78eb804"
     end
   end
 
