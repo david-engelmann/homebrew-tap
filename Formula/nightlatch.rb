@@ -5,23 +5,23 @@ class Nightlatch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.4.1/nightlatch-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "0f2939ab2f00d0aa3ca1d1dd85648438e60145a8f5bd2f4b485183d0dac4da91"
+      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.5.0/nightlatch-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c191cc3b96e31dbcf6e9aaaa9b58fcfd60aa0fb7a6b8c30c74ab38d35ccb030f"
     end
     on_intel do
-      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.4.1/nightlatch-v0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "3b1ac20ae1b0fce840d177afb23552a96ee18023fc32100ead3b750e790ddfe1"
+      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.5.0/nightlatch-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "33a8b0d46dccfb6d372477b286acbb338027a2e492ff4bfacd73b6d7aa97bf1c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.4.1/nightlatch-v0.4.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e215b17de12a21ac5b1204d7df6f3a2e5c6fea87d21b8a3c9eb632df20f32cb9"
+      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.5.0/nightlatch-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "06b9b875c2035d64cd33380c60ec35bcdcf544063b045ac84432fd98bb47195d"
     end
     on_intel do
-      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.4.1/nightlatch-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b2103cad427add102a71fb7665fbe310475a98e477ae9034420b219f8f8b5343"
+      url "https://github.com/david-engelmann/nightlatch/releases/download/v0.5.0/nightlatch-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ba0c6b39f765e65fde5f214591fb73e298493513c6c3338683e3640868da65be"
     end
   end
 
